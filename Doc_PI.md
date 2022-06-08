@@ -1,9 +1,8 @@
 # Módulo de Proyecto Integrado
-## Proyecto: _Título_
-### Curso <20xx/20xx>
+## Proyecto: _Lorawan_
+### Curso <2021/2022>
 
-### _Nombre del alumno 1 - Curso_
-### _Nombre del alumno 2 - Curso_
+### _Juan José Gil Luna - Curso 2º ASIR_
 
 ---
 

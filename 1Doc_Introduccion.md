@@ -1,1 +1,1 @@
-_Breve introducción al problema propuesto._
+_Disponemos de sensores de distintos tipos. Es necesaria la correcta configuración del servidor y los sensores para poder representar los datos que estos nos brindan._
