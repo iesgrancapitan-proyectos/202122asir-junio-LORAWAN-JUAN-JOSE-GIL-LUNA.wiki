@@ -1,5 +1,9 @@
 ### 3.1. Estado actual
-_Descripción del estado actual del problema propuesto. Si ya hay una solución, describirla._
+_Actualmente existen en el mercado una multitud de sensores, los cuales sirven para cualquier tipo de medición. De echo, ciertos sensores son analógicos, por lo que podemos interpretar la señal de entrada o de salida dependiendo del dispositivo al que lo conectemos. Dichos sensores tienen un problema, y es que necesitan ayuda para enviar la información de estos a los canales correspondientes por los que un humano puede recopilar y/o entender que es la información que el sensor nos brinda, el motivo por el que ha saltado la alarma o la medición y llegar a una conclusión válida como resultado de nuestro problema._
+
+_La red Lorawan actualmente es pública. Existen soluciones de libre uso y otras de pago para el tratamiento de los datos de los sensores, pero es cierto que todo sensor, será necesario ser montado , comprado o fabricado por el usuario que quiera acceder a la red. Y por último es necesario un gateway lo suficientemente cercano como para recibir los datos de la red._
 
 ### 3.2. Estudio de soluciones existentes
-_Búsqueda y descripción de soluciones a ese problema ya instaladas en otros sitios._
+_Las mismas empresas que tienen en venta los sensores, tales como vamos a ver en nuestro proyecto (Milesight, Adeunis entre otras), tienen a su disposición plataformas inteligentes IoT para realizar una instalación del proyecto como Plug & Play. Debido a la puesta en marcha de los sensores, es necesario tener una plataforma a la que conectar los sensores, pero como estas plataformas tienen sus limitaciones en las versiones de comunidad en vez de enterprise las cuales tienen licencias prohibitivas, es necesario buscar plataformas de software libre las cuales podamos realizar uso de ellas para conectar nuestros sensores._
+
+_En los próximos puntos del proyecto, redactaremos nuestro plan de trabajo, diseño, implantación, recursos (tanto hardware como software en donde se ha realizado el estudio de dichas soluciones software) y conclusiones de lo que viene siendo la conexión y despliegue de nuestros sensores por las diferentes plataformas disponibles._
