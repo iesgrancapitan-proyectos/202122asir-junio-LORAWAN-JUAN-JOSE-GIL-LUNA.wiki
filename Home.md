@@ -1,4 +1,4 @@
-Bienvenido a la Wiki del Proyecto Integrado _Nombre del Proyecto_
+Bienvenido a la Wiki del Proyecto Integrado _LoraWan_
 
 En esta Wiki encontrarás toda la infomación relacionada con el Proyecto Integrado. Desde la documentación oficial del proyecto, como todos los Manuales asociados al mismo.
 
@@ -6,11 +6,7 @@ Puedes acceder a cualquiera de ellos en las siguientes secciones de la Wiki:
 
 1. [Documentación del Proyecto](Doc_PI)
 2. [Manual de Despliegue/Instalación](Manual_Despliegue)
-3. _[Manual de usuario](Manual_Usuario) Si fuera necesario_
-4. _Añade las secciones necesarias si las necesitas_
+3. [Configuración de los Dispostivos](Configuracion_dispositivos)
+4. [Interpretación de los resultados](Interpretacion_resultados)
 
-__**Importar la Wiki:**_ Para añadir esta plantilla a la Wiki de tu proyecto, sigue estás [instrucciones](Instrucciones_wiki). Elimina el recurso cuando hayas importado la wiki a tu proyecto._
-
-__**Ayuda:**_ Consulta [la documentación oficial de Github sobre la creación de páginas](https://docs.github.com/es/github/building-a-strong-community/documenting-your-project-with-wikis) en la wiki si tienes alguna duda_ 
-
-__**Nota:**_ Sustituye por la información solicitada o elimina el contenido en cursiva en todos los documentos._
+ __**Nota:**_ Este proyecto contiene tecnologías en Desarrollo y puede que estos manuales hayan cambiado para cuando se quiera revisar el proyecto en años próximos. Normalmente la Configuración base es la misma, pero pueden que cambien los protocolos y otras cosas. Buena suerte._
