@@ -2,5 +2,6 @@
 
 1. [Inicio](Home)
 2. [Documentación del Proyecto](Doc_PI)
-3. [Manual de Despliegue](Manual_Despliegue)
-4. [Manual de Usuario](Manual_Usuario)
+3. [Manual de Despliegue/Instalación](Manual_Despliegue)
+4. [Configuración de los Dispositivos](Configuracion_dispositivos)
+5. [Interpretación de los resultado](Interpretacion_resultados)
