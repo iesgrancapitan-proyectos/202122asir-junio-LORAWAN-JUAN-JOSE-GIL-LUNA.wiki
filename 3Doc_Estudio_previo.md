@@ -1,9 +1,12 @@
 ### 3.1. Estado actual
-_Actualmente existen en el mercado una multitud de sensores, los cuales sirven para cualquier tipo de medición. De echo, ciertos sensores son analógicos, por lo que podemos interpretar la señal de entrada o de salida dependiendo del dispositivo al que lo conectemos. Dichos sensores tienen un problema, y es que necesitan ayuda para enviar la información de estos a los canales correspondientes por los que un humano puede recopilar y/o entender que es la información que el sensor nos brinda, el motivo por el que ha saltado la alarma o la medición y llegar a una conclusión válida como resultado de nuestro problema._
 
-_La red Lorawan actualmente es pública. Existen soluciones de libre uso y otras de pago para el tratamiento de los datos de los sensores, pero es cierto que todo sensor, será necesario ser montado , comprado o fabricado por el usuario que quiera acceder a la red. Y por último es necesario un gateway lo suficientemente cercano como para recibir los datos de la red._
+_Actualmente, en el instituto, no se dispone de ningún sensor de ningun tipo. Durante la pandemia hubo algún intento de medidor de CO2 dentro de una clase, pero se terminó optando por ventilar la clase cada hora._
+
+_No se dispone de ningun sistema para poder comprobar el estado del aula, ni alarma, ni nada por el estilo. Con los sensores nuevos que tiene el centro, podemos crear un sistema por el cuál dichos sensores estén dentro del aula realizando las mediciones pertinentes, así el profesorado puede tomar las medidas oportunas._
 
 ### 3.2. Estudio de soluciones existentes
-_Las mismas empresas que tienen en venta los sensores, tales como vamos a ver en nuestro proyecto (Milesight, Adeunis entre otras), tienen a su disposición plataformas inteligentes IoT para realizar una instalación del proyecto como Plug & Play. Debido a la puesta en marcha de los sensores, es necesario tener una plataforma a la que conectar los sensores, pero como estas plataformas tienen sus limitaciones en las versiones de comunidad en vez de enterprise las cuales tienen licencias prohibitivas, es necesario buscar plataformas de software libre las cuales podamos realizar uso de ellas para conectar nuestros sensores._
 
-_En los próximos puntos del proyecto, redactaremos nuestro plan de trabajo, diseño, implantación, recursos (tanto hardware como software en donde se ha realizado el estudio de dichas soluciones software) y conclusiones de lo que viene siendo la conexión y despliegue de nuestros sensores por las diferentes plataformas disponibles._
+_Actualmente existen en el mercado una multitud de sensores, los cuales sirven para cualquier tipo de medición. De echo, existen ciertos sensores analógicos, en los que podemos interpretar la señal de entrada o de salida dependiendo del dispositivo al que lo conectemos. Antiguamente, en algunos institutos lo que habia era un termómetro en algun patio o pasillo para saber la temperatura que hacia._
+
+_En empresas, todo este sistema esta controlado por una climatización la cual eligen los usuarios, pero no hay ni medidores de CO2, humedad y otros. Solo en ciertas empresas que requieren de un ambiente controlado, tienen a su disposición distintos medidores para controlarlo._
+
