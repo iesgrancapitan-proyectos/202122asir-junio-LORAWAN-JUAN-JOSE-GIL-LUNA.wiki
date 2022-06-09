@@ -6,7 +6,7 @@ _La idea es tener un sistema en el cual los profesores puedan monitorizar el amb
 ### 5.2. Diseño detallado
 _Para nuestro problema, hemos llegado a la conclusión de que la mejor manera es la siguiente:_
 
-![Diseño detallado](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LOWARAN-JUAN-JOSE-GIL-LUNA/blob/main/Esquemas/Diseño_proyecto.jpg)
+![Diseño detallado](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LOWARAN-JUAN-JOSE-GIL-LUNA/blob/main/Esquemas/Diseño_proyectov2.jpg)
 
 _Disponemos de una serie de sensores repartidos por diferentes aulas. Estos sensores se conectan por la red Lorawan al gateway del instituto. A través de internet, el gateway envia la información a un servidor debian/ubuntu en el que se esta ejecutando docker con una instancia de PostgreeSQL y Chirpstack. Chirpstack interpreta y decodifica esa información, aportando los resultados a un archivo json.  A partir de aqui, tenemos dos opciones:_
 
