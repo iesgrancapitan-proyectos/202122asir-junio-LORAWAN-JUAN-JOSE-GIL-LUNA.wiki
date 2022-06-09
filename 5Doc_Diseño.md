@@ -10,5 +10,5 @@ _Para nuestro problema, hemos llegado a la conclusión de que la mejor manera es
 
 _Disponemos de una serie de sensores repartidos por diferentes aulas. Estos sensores se conectan por la red Lorawan al gateway del instituto. A través de internet, el gateway envia la información a un servidor debian/ubuntu en el que se esta ejecutando docker con una instancia de PostgreeSQL y Chirpstack. Chirpstack interpreta y decodifica esa información, aportando los resultados a un archivo json.  A partir de aqui, tenemos dos opciones:_
 
-1) O los datos decodificados son enviados a influxDB y transmitidos por MQTT a nodered, el cual envia a grafana los datos para plotear las graficas de los datos.
+1) Los datos decodificados son enviados a influxDB y transmitidos por MQTT a nodered, el cual envia a grafana los datos para plotear las graficas de los datos.
 2) Los datos en Json son almacenados en un archivo descargado de chirpstack, separado del resto de información y en excel se muestran las gráficas para generar informes.
