@@ -1,6 +1,6 @@
 ### 6.1. Herramientas hardware
 
-[Insertar imagen]
+![Sensor CO2](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LOWARAN-JUAN-JOSE-GIL-LUNA/blob/main/Fotos%20Dispositivos/Sensor_CO2.jpeg)
 1) Sensor ARF8373A  (CO2 ADEUNIS)
 
 _Triple acción: Temperatura, Humedad, CO2._  
@@ -13,7 +13,7 @@ _Producto a bateria_
 _Batería entre 5/10 años de vida._  
 _Hasta 2km en zonas urbanas._  
 
-[Insertar imagen]
+![Sensor Luminosidad y presencia](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LOWARAN-JUAN-JOSE-GIL-LUNA/blob/main/Fotos%20Dispositivos/SensorLuminosidadyPresencia.jpeg)
 
 2) Sensor ARF8276A (Presencia y luminosidad Adeunis)
 
@@ -30,7 +30,7 @@ _Preparado para ser integrado en un muro_
 _Batería entre 5/10 años de vida._  
 _Hasta 2km en zonas urbanas._  
 
-[Insertar imagen]
+![Sensor Temperatura y Humedad](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LOWARAN-JUAN-JOSE-GIL-LUNA/blob/main/Fotos%20Dispositivos/SensorHumedadytemperatura.jpeg)
 
 3) Sensor ARF8275A (Temperatura y Humedad Adeunis)
 
@@ -47,7 +47,7 @@ _Configuracion remota o local_
 _Batería entre 5/10 años de vida._  
 _Hasta 2km en zonas urbanas._  
 
-[Insertar imagen]
+![Sensor Milesight](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LOWARAN-JUAN-JOSE-GIL-LUNA/blob/main/Fotos%20Dispositivos/SensorMilesight.jpeg)
 
 4) Milesight EM300-TH-868M (Sensor de monitorización ambiental Milesight)
 
@@ -59,8 +59,6 @@ _Configuración por NFC_
 _Temperatura operativa -30ºC / +70ºC_  
 _Hasta 15km en areas rurales y 2km en zonas urbanas._  
 
-[Insertar imagen]
-
 5) Sensor ARF8190BA-B02 (Sensor de corriente eléctrica adeunis)
 
 _Alimentación por bateria._  
@@ -68,8 +66,6 @@ _Certificación IP67._
 _Detecta hasta 100A._  
 _Temperatura operativa -20ºC/+70ºC_  
 _De 0-10V._  
-
-[Insertar imagen]
 
 6) Dragino LIG16 (Gateway)
 
