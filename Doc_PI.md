@@ -17,12 +17,12 @@
 5. [Diseño](5Doc_Diseño)
    1. Diseño general
    2. Diseño detallado
-6. [Recursos](7Doc_Recursos)
+6. [Recursos](6Doc_Recursos)
    1. Herramientas hardware
    2. Herramientas software
    3. Personal
    4.  Presupuesto
-7. [Implantación](6Doc_Implantación)
+7. [Implantación](7Doc_Implantación)
 8. [Conclusiones](8Doc_Conclusiones)
    1. Grado de consecución de objetivos
    2. Problemas encontrados
