@@ -74,12 +74,19 @@ _Compatible con la red Helium (crypto para compartir red internet)._
 _Compatible con el protocolo MQTT._  
 _Punto de acceso inalambrico._  
 
+Requisitos Hardware Máquina Virtual
+
+VCPU: 2 nucleos (4 threads recomendado)
+RAM: 6GB minimo (8GB recommendado)
+HDD: 50 GB
+
 ### 6.2. Herramientas software
 
 1) Ubuntu o Debian.
 2) Docker (Para el servidor Chirpstack y la base de datos que este maneja.)
 3) Chirpstack.
 4) PostgreeSQL.
+5) Redis-Server.
 
 Puertos Necesarios a abrir:
 
