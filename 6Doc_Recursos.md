@@ -1,0 +1,93 @@
+### 6.1. Herramientas hardware
+
+[Insertar imagen]
+1) Sensor ARF8373A  (CO2 ADEUNIS)
+
+_Triple acción: Temperatura, Humedad, CO2._
+_Resumen Diario por tablas._
+_Indice, tiempo de aire con mala calidad, min/max/media de temperatura, humedad y CO2_
+_Opciones de configurarlo a traves del botón._
+_Luz indicador del estado del ambiente._
+_Compatible con admisión remota._
+_Producto a bateria_
+_Batería entre 5/10 años de vida._
+_Hasta 2km en zonas urbanas._
+
+[Insertar imagen]
+
+2) Sensor ARF8276A (Presencia y luminosidad Adeunis)
+
+_Cuatro funciones: Presencia, luminosidad, boton de alerta y contacto seco_
+_Un diseño de producto adaptado a cualquier medio ambiente_
+_Compatible con admisión remota._
+_Producto a bateria_
+_Compatible con KARE o KARE+ (plataforma de pago de adeunis)._
+_Certificación IP20_
+_Temperatura de funcionamiento -20ºC / +60ºC_
+_Compatible con Lorawan EU863-870_
+_Alerta de bateria baja_
+_Preparado para ser integrado en un muro_
+_Batería entre 5/10 años de vida._
+_Hasta 2km en zonas urbanas._
+
+[Insertar imagen]
+
+3) Sensor ARF8275A (Temperatura y Humedad Adeunis)
+
+_Funciones de boton de alarma y contacto seco._
+_Diseño adaptado a cualquier tipo de medio ambiente._
+_Temperatura operativa -20ºC / +60ºC_
+_Certificación IP20_
+_Compatible con Lorawan EU863-870_
+_Compatible con KARE o KARE+ (plataforma de pago de adeunis)._
+_Redundancia de datos._
+_Repeticion de alarma._
+_Bateria reemplazable._
+_Configuracion remota o local_
+_Batería entre 5/10 años de vida._
+_Hasta 2km en zonas urbanas._
+
+[Insertar imagen]
+
+4) Milesight EM300-TH-868M (Sensor de monitorización ambiental Milesight)
+
+_Certificación IP67 A prueba de agua._
+_Funcion Temperatura y Humedad._
+_Capacidad para 2 baterias._
+_Batería entre 5/10 años de vida._
+_Configuración por NFC_
+_Temperatura operativa -30ºC / +70ºC_
+_Hasta 15km en areas rurales y 2km en zonas urbanas._
+
+[Insertar imagen]
+
+5) Sensor ARF8190BA-B02 (Sensor de corriente eléctrica adeunis)
+
+_Alimentación por bateria._
+_Certificación IP67._
+_Detecta hasta 100A._
+_Temperatura operativa -20ºC/+70ºC_
+_De 0-10V._
+
+[Insertar imagen]
+
+6) Dragino LIG16 (Gateway)
+
+_Compatible con multiples aplicaciones y servidores IoT._
+_Compatible con la red Helium (crypto para compartir red internet)._
+_Compatible con el protocolo MQTT._
+_Punto de acceso inalambrico._
+
+### 6.2. Herramientas software
+
+1) Ubuntu o Debian.
+2) Docker (Para el servidor Chirpstack y la base de datos que este maneja.)
+3) Chirpstack.
+4) PostgreeSQL.
+
+### 6.3. Personal
+
+_Para este proyecto, solo se necesita instalar los sensores previamente configurados. Por lo tanto no se necesita nada mas que una persona que configure los dispositivos y los coloque donde se necesite._
+
+### 6.4. Presupuesto
+
