@@ -85,6 +85,14 @@ _Punto de acceso inalambrico._
 3) Chirpstack.
 4) PostgreeSQL.
 
+Puertos Necesarios a abrir:
+
+-8080 tcp:udp (Chripstack)
+-8000 tcp:udp(interfaz web dragino)
+-1700  udp (bridge Gateway)
+-1880-1900 tcp:udp (MQTT- NodeRed)
+-3000 tcp:udp (grafana)
+
 ### 6.3. Personal
 
 _Para este proyecto, solo se necesita instalar los sensores previamente configurados. Por lo tanto no se necesita nada mas que una persona que configure los dispositivos y los coloque donde se necesite._
