@@ -42,11 +42,11 @@ _sudo apt install git_
 _git clone https://github.com/brocaar/chirpstack-docker.git_
 
 ### 2.2 Accedemos a la carpeta de chirpstack-docker:
-_cd chirpstack-docker_  
+_cd chirpstack-docker_   
 
 ![Clonando-repositorio-chirpstack](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue4.png)
 
-_Si requerimos de configurar puertos, tenemos opción de modificarlos en el docker-compose.yml_
+_Si requerimos de configurar puertos, tenemos opción de modificarlos en el docker-compose.yml_  
 
 ![Comprobando-yml](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue5.png)
 
@@ -96,19 +96,19 @@ _Podemos crear nuestra propia organización dentro del Servidor, por si por ejem
 ![Creando-la-organización](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue19.png)
 
 ### 4.1 Creamos la red Iot:
-_Para ello, accedemos a Network-Servers, escribimos un nombre y usamos el nombre de chirpstack-network-server:8000 porque lo ejecutamos en localhost._
+_Para ello, accedemos a Network-Servers, escribimos un nombre y usamos el nombre de chirpstack-network-server:8000 porque lo ejecutamos en localhost:_  
 
 ![Creando-la-red-Iot](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue12.png)
 
 ### 4.2 Creamos los perfiles del Gateway:
-_Creamos los perfiles del Gateway. Los canales del gateway para Europa son los 3 primeros, es decir 0,1,2:_
+_Creamos los perfiles del Gateway. Los canales del gateway para Europa son los 3 primeros, es decir 0,1,2:_  
 ![Creando-la-red-Iot](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue13.png)
 
 _Esta información la podemos encontrar en el documento del siguiente enlace:_
 https://lora-alliance.org/resource_hub/rp2-1-0-3-lorawan-regional-parameters/
 
 ### 4.3 Perfiles de servicios:
-_Creamos los perfiles de servicio:_
+_Creamos los perfiles de servicio:_  
 ![Creando-perfiles-servicio](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue20.png)
 
 _Deberiamos una vez echo esto, ver en la pestaña de gateway en los datos que ya se ha conectado nuestro gateway:_
