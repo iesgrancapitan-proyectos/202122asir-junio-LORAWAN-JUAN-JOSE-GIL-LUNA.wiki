@@ -6,7 +6,7 @@ _Una máquina virtual o servidor con Ubuntu/Debian Server instalado y actualizad
 _En una instalación de Ubuntu o Debian realizaremos los siguientes pasos:_
 
 ### 1.2 Actualizamos el sistema
-_sudo apt update & upgrade_
+_sudo apt update & upgrade_  
 ![Actualización-del-sistema](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue1.png)
 
 ### 1.3 Instalamos las dependencias necesarias:
@@ -31,11 +31,11 @@ _sudo apt install docker-ce docker-compose_
 
 ### 1.9 Comprobamos las versiones de docker y docker-compose:
 _docker --version_  
-_docker-compose --version_
+_docker-compose --version_  
 ![Preparando-versiones-docker&compose](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue3.png)
 
 ## 2. Iniciamos la instalación del servidor Chirpstack:
-_Para iniciar la instalación, deberemos clonar el repositorio de chirpstack para docker-compose en la carpeta que nosotros queramos. Para ello, necesitamos git:_  
+_Para iniciar la instalación, deberemos clonar el repositorio de chirpstack para docker-compose en la carpeta que nosotros queramos. Para ello, necesitamos git:_    
 _sudo apt install git_
 
 ### 2.1 Clonación repositorio chirpstack:
@@ -80,6 +80,7 @@ _Configuramos la red cableada por DHCP y la red lan la configuramos como queramo
 
 ![Red-LAN-Configuracion](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue16.png)
 
+_Nota: Se necesitan los puertos 1700 para el Servidor IoT, permisividad de ICMP y el puerto 8080 para el servidor chirpstack.Dragino usa el puerto 8000_
 ### 3.3 Configuramos la red inalámbrica:
 _Si deseamos cambiar la red wifi, tan solo nos metemos en la configuración wifi y tenemos todas las opciones que nos da:_
 
@@ -87,7 +88,78 @@ _Si deseamos cambiar la red wifi, tan solo nos metemos en la configuración wifi
 
 ### 3.3 Configuramos la red IoT:
 _Tenemos que espeficiar cual es nuestro servidor IoT:_
-![Red-Wifi-Configuracion](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue18.png)
+![Red-IoT-Configuracion](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue18.png)
+
+## 4. Configuramos el servidor IoT:
+_Podemos crear nuestra propia organización dentro del Servidor, por si por ejemplo tenemos mas de una:_
+
+![Creando-la-organización](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue19.png)
+
+### 4.1 Creamos la red Iot:
+_Para ello, accedemos a Network-Servers, escribimos un nombre y usamos el nombre de chirpstack-network-server:8000 porque lo ejecutamos en localhost._
+
+![Creando-la-red-Iot](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue12.png)
+
+### 4.2 Creamos los perfiles del Gateway:
+_Creamos los perfiles del Gateway. Los canales del gateway para Europa son los 3 primeros, es decir 0,1,2:_
+![Creando-la-red-Iot](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue13.png)
+
+_Esta información la podemos encontrar en el documento del siguiente enlace:_
+https://lora-alliance.org/resource_hub/rp2-1-0-3-lorawan-regional-parameters/
+
+### 4.3 Perfiles de servicios:
+_Creamos los perfiles de servicio:_
+![Creando-perfiles-servicio](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue20.png)
+
+_Deberiamos una vez echo esto, ver en la pestaña de gateway en los datos que ya se ha conectado nuestro gateway:_
+
+![Gateway-Connectado](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue21.png)
+
+### 4.4 Perfiles de dispositivos:
+_Creamos los perfiles d elos dispositivos. Esta información suele aparecer en la pagina del fabricante del sensor. Necesitamos crear un perfil de dispositivo por sensor:_
+
+![Perfiles-Dispositivos](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue23.png)
+
+_Nota: Importante activar el Join OTAA:_
+
+![Join-otaa](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue26.png)
 
 
+### 4.5 Decoder:
+_El fabricante da un coódigo decodificador para descofidicar la información que nos llega sobre el dispositivo. Solo tenemos que escribir Custom JavaScripr codec functions y pegar el codigo del fabricante:_
 
+![Decoder-Dispositivo](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue25.png)
+
+### 4.6 Configuración del sensor:
+_Creamos la aplicación para el sensor:_  
+
+![Configurando-aplicacion](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue27.png)
+
+### 4.7 Creamos el sensor:
+_Le damos al boton de añadir dispositivo:_  
+
+![Creación-del-sensor](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue28.png)
+
+### 4.8 Configuramos los parámetros del sensor que vamos a conectar:
+
+_Esta información se vera mas a fondo en la configuración de los dispositivos:_
+
+![Configurando-dispositivo](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue29.png)
+
+### 4.9 Ya se pueden visualizar los resultados:
+
+_Una vez que termines de configuar, en los sensores en DATA, podremos ver la representación de los datos de los sensores:_
+
+![Mostrando-los-resultados](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue30.png)
+
+_Adicional: Podemos ver los resultados en directo si configuramos mosquito:_
+
+![Mosquito-datos](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue31.png)  
+
+![Mosquito-datos](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue32.png)  
+
+![Mosquito-datos](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue33.png)
+
+_Existen multitud de integraciones como mejora a futuro del proyecto:_
+
+![Integraciones](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue34.png)
