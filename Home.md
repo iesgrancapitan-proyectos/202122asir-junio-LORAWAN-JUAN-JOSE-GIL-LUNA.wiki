@@ -5,7 +5,7 @@ En esta Wiki encontrarás toda la infomación relacionada con el Proyecto Integr
 Puedes acceder a cualquiera de ellos en las siguientes secciones de la Wiki:
 
 1. [Documentación del Proyecto](Doc_PI)
-2. [Manual de Despliegue/Instalación](Manual_Despliegue)
+2. [Manual de Despliegue/Instalación](7Doc_Implantación)
 3. [Configuración de los Dispostivos](Configuracion_dispositivos)
 4. [Interpretación de los resultados](Interpretacion_resultados)
 
