@@ -6,9 +6,9 @@ _De los sensores que disponemos en el departamento, 1 se configura a través de 
 
 ---
 
-## 1. Sensores Adeunis
+# 1. Configuración de red Sensores
 
-_Comenzaremos con los sensores de Adeunis. Pero antes explicaremos unas cosas:_  
+_Comenzaremos explicando unas cosas:_  
 
 _La mayoría de los sensores tienen parte de configuración de red y otra parte de configuración de las funciones de red. Todos los sensores se conectan por OTAA y la configuración de red es muy parecida._  
 
