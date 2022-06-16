@@ -152,6 +152,10 @@ _Una vez que termines de configuar, en los sensores en DATA, podremos ver la rep
 
 ![Mostrando-los-resultados](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue30.png)
 
+_También podemos ver desde el gateway que todo funciona correctamente:_  
+
+![Mostrando-los-resultados](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Dragino_Configurado.png)
+
 _Adicional: Podemos ver los resultados en directo si configuramos mosquito:_
 
 ![Mosquito-datos](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Capturas%20despliegue/Despliegue31.png)  
