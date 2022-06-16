@@ -103,6 +103,8 @@ _Opciones del botón:_
 
 ![Detector-movimiento](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Configuración%20Dispositivos/Sensor%20Movimientos%20y%20presencia/Screenshot_5.png)
 
+---
+
 ### 1.4 Milesight Sensor Temperatura y Humedad (EM300-TH-868M)
 
 _Este sensor se configura a través de la aplicación de Milesight Toolbox:_  
