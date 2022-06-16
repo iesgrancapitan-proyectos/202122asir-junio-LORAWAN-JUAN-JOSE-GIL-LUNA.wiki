@@ -18,6 +18,14 @@ _Para registrar el sensor en cualquier red IoT o servidor IoT es necesario confi
 
 ![Confort-Configuracion de red](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Configuración%20Dispositivos/Confort/Screenshot_3.png)
 
+_Otra cosa a controlar es la histeresis, estan los limites o Threshold, y luego esta la hystereis que es como el humbral que tiene que pasar que se desactive la alarma:_  
+
+![Histeresis](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Esquemas/Hysteresis.jpg)
+
+_La mayoria de Sensores se pueden controlar y programar por Terminal:_
+
+![Co2-confort-9](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Configuración%20Dispositivos/Confort%20CO2/Screenshot_9.png)
+
 ### 1.1 Confort Adeunis (ARF8275AAF)
 
 _Este sensor sirve para medir tanto temperatura como humedad._
@@ -43,7 +51,7 @@ _Este sensor nos da la opcion de medir tanto CO2, como temperatura y humedad:_
 
 ![Co2-confort](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Configuración%20Dispositivos/Confort%20CO2/Screenshot_1.png)
 
-_Las opciones para todos son iguales:_  
+_Las opciones de red para todos son iguales:_  
 
 ![Co2-confort-2](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Configuración%20Dispositivos/Confort%20CO2/Screenshot_2.png)
 
@@ -66,7 +74,3 @@ _En la parte de CO2 se mide en ppm:_
 _El resto son opciones de iluminación y repetición de iluminación:_
 
 ![Co2-confort-8](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Configuración%20Dispositivos/Confort%20CO2/Screenshot_8.png)
-
-_La mayoria de Sensores se pueden controlar y programar por Terminal:_
-
-![Co2-confort-9](https://github.com/iesgrancapitan-proyectos/202122asir-junio-LORAWAN-JUAN-JOSE-GIL-LUNA/blob/main/Capturas/Capturas/Configuración%20Dispositivos/Confort%20CO2/Screenshot_9.png)
