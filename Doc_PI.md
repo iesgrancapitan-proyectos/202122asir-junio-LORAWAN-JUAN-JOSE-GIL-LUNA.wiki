@@ -22,7 +22,7 @@
    2. Herramientas software
    3. Personal
    4.  Presupuesto
-7. [Implantación](7Doc_Implantación)
+7. [Implantación/Despliegue](7Doc_Implantación)
 8. [Conclusiones](8Doc_Conclusiones)
    1. Grado de consecución de objetivos
    2. Problemas encontrados
