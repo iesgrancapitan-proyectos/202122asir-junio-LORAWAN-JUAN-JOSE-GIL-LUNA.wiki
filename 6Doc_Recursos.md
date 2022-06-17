@@ -106,3 +106,19 @@ _Para este proyecto, solo se necesita instalar los sensores previamente configur
 
 ### 6.4. Presupuesto
 
+_La mayor parte del presupuesto esta concentrada en el Gateway, tiene que ser lo suficientemente bueno como para poder controlar tantos sensores como se desee:_  
+
+_Materiales:_  
+
+- Dragino Lig 16: 190,59€
+- Adeunis Sensor Comfort CO2 Lorawan: 227,29€
+- Adeunis Sensor de Corriente 100A Lorawan: 146,39€
+- Adeunis Sensor de movimiento: 108,89€
+- Adeunis Sensor Temperauta y Humedad: 97,29€
+- Milesight Sensor Temperatura y Humedad: 58,99€
+
+_Materiales a tener en cuenta pero que no repercuten sobre el precio:_  
+
+- Servidor/Equipo Ubuntu/Debian (Suministrado por el centro.)
+
+Total Presupuesto: 829,35€
