@@ -6,9 +6,6 @@ _Tenemos una serie de requisitos y/o objetivos los cuales son los siguientes:_
 
 1. Anális Funcionalidad y estructura de la red LoraWan.
 2. Análisis de los dispositivos/sensores.
-3. Análisis aplicación Informes.
-4. Prueba de Concepto.
-5. Identificación de problemas.
-6. Propuestas de Resolución de dichos problemas.
-7. Despliegue final.
-8. Futuras Mejoras.
+3. Prueba de Concepto.
+4. Despliegue final.
+5. Futuras Mejoras.
